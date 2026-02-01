@@ -1,0 +1,9 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: hello-backstage
+  description: My first Backstage component
+spec:
+  type: service
+  owner: user:guest
+  lifecycle: experimental
